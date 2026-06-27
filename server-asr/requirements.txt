@@ -1,0 +1,4 @@
+setuptools>=70,<81
+faster-whisper==1.2.1
+ctranslate2==4.4.0
+# Optional: install onnxruntime and set WHISPER_VAD_FILTER=true for VAD.
